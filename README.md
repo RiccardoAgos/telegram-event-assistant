@@ -52,3 +52,7 @@ Scenario checks use synthetic fixtures in `tests/fixtures`, **a real PostgreSQL 
 Each analysis reprocesses the collected conversation; it is not incremental. Analysis requests have a shared 30-second cooldown per group. Only text is collected: audio, images and later message edits are not processed. Only one time/place combination per date is supported. AI output can be wrong and must be checked by the group.
 
 The unanswered count is an estimate based on group membership, excluding this bot; other bots or membership changes can affect it. Expired sessions and raw messages are deleted by periodic cleanup, while the latest successful result remains until a new event starts. Summaries can contain names and event details. Collected messages are sent to the AI provider on analysis, so inform group members before use. Credentials and real conversation data are excluded from this repository.
+
+## Related projects
+
+[ExpenseMate - mobile app showcase](https://github.com/RiccardoAgos/expensemate) · [Telegram Scheduler Bot](https://github.com/RiccardoAgos/telegram-scheduler-bot) · [Personal website](https://riccardoagos.github.io/)
