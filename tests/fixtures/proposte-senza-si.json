@@ -1,0 +1,25 @@
+{
+  "scenarioId": "proposte-senza-si",
+  "description": "Tre proposte senza alcun sì: le prime due hanno soltanto no e forse, la terza nessuna risposta. /riepilogo non seleziona date, /proposte le mostra tutte. Il totale di 8 partecipanti è fittizio.",
+  "title": "Cena tra amici",
+  "expectedModel": "gpt-5.4",
+  "expectedParticipantCount": 8,
+  "messages": [
+    {"id":"msg-1","senderId":"user-1","senderName":"Riccardo","sentAt":"2026-11-27T18:00:00+01:00","text":"Per la cena propongo sabato 28 novembre 2026 alle 21:00 alla Cascina delle Rose. È solo una proposta, non ho ancora dato la mia disponibilità."},
+    {"id":"msg-2","senderId":"user-2","senderName":"Matteo","sentAt":"2026-11-27T18:01:00+01:00","text":"Sabato 28 novembre forse ci sono."},
+    {"id":"msg-3","senderId":"user-3","senderName":"Gioele","sentAt":"2026-11-27T18:02:00+01:00","text":"Sabato 28 novembre io non posso venire."},
+    {"id":"msg-4","senderId":"user-4","senderName":"Ada","sentAt":"2026-11-27T18:03:00+01:00","text":"Altra proposta per la cena: domenica 29 novembre 2026 alle 20:00 a Carpegna. Non è una mia conferma di presenza."},
+    {"id":"msg-5","senderId":"user-1","senderName":"Riccardo","sentAt":"2026-11-27T18:04:00+01:00","text":"Per domenica 29 novembre io non ci sono."},
+    {"id":"msg-6","senderId":"user-2","senderName":"Matteo","sentAt":"2026-11-27T18:05:00+01:00","text":"Per domenica 29 novembre sono in forse."},
+    {"id":"msg-7","senderId":"user-3","senderName":"Gioele","sentAt":"2026-11-27T18:06:00+01:00","text":"Valutiamo anche lunedì 30 novembre 2026 per la cena. Orario e luogo da definire. È solo una proposta, non sto dicendo che ci sono."},
+    {"id":"msg-8","senderId":"user-4","senderName":"Ada","sentAt":"2026-11-27T18:07:00+01:00","text":"Oggi il traffico era terribile, ci ho messo un'ora a tornare a casa."},
+    {"id":"msg-9","senderId":"user-2","senderName":"Matteo","sentAt":"2026-11-27T18:08:00+01:00","text":"Per domenica 29 novembre resto in forse, non è una conferma."}
+  ],
+  "expected": [
+    {"date":"2026-11-28","time":"21:00","place":"Cascina delle Rose","yes":[],"no":["user-3"],"maybe":["user-2"]},
+    {"date":"2026-11-29","time":"20:00","place":"Carpegna","yes":[],"no":["user-1"],"maybe":["user-2"]},
+    {"date":"2026-11-30","time":null,"place":null,"yes":[],"no":[],"maybe":[]}
+  ],
+  "expectedLeadingDates": [],
+  "expectedHasUncertainties": false
+}

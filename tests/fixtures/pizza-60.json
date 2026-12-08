@@ -1,0 +1,315 @@
+{
+    "scenarioId": "pizza-60",
+    "description": "Sei amici organizzano una pizza tra calcio, lavoro, battute e cambi di idea. Una sola proposta di data, ora e luogo.",
+    "title": "Pizza tra amici",
+    "messages": [
+      {
+        "id": "msg-1",
+        "senderId": "user-1",
+        "text": "Organizziamo una pizza sabato 21 novembre 2026 alle 20 alla Pizzeria Da Mario? Io ci sono."
+      },
+      {
+        "id": "msg-2",
+        "senderId": "user-2",
+        "text": "Buongiorno una sega, sono in coda da quaranta minuti."
+      },
+      {
+        "id": "msg-3",
+        "senderId": "user-3",
+        "text": "Per la pizza di sabato da Mario alle 20 io ci sono."
+      },
+      {
+        "id": "msg-4",
+        "senderId": "user-4",
+        "text": "Avete visto il gol di ieri? Il portiere stava già al bar."
+      },
+      {
+        "id": "msg-5",
+        "senderId": "user-5",
+        "text": "Quella difesa fa acqua da tutte le parti."
+      },
+      {
+        "id": "msg-6",
+        "senderId": "user-6",
+        "text": "Non iniziate col calcio anche qua, vi prego."
+      },
+      {
+        "id": "msg-7",
+        "senderId": "user-2",
+        "text": "Per la pizza sabato forse ci sono, devo capire se lavoro."
+      },
+      {
+        "id": "msg-8",
+        "senderId": "user-4",
+        "text": "Anche per me la pizza di sabato è un forse: aspetto conferma del turno."
+      },
+      {
+        "id": "msg-9",
+        "senderId": "user-5",
+        "text": "Io confermo la pizza sabato 21 alle 20 alla Pizzeria Da Mario."
+      },
+      {
+        "id": "msg-10",
+        "senderId": "user-6",
+        "text": "Sabato c'è la partita e sono allo stadio, quindi alla pizza non vengo."
+      },
+      {
+        "id": "msg-11",
+        "senderId": "user-1",
+        "text": "Che squadra di disperati comunque."
+      },
+      {
+        "id": "msg-12",
+        "senderId": "user-3",
+        "text": "Parli della squadra di calcio o di noi?"
+      },
+      {
+        "id": "msg-13",
+        "senderId": "user-1",
+        "text": "Entrambe, ma voi siete più costosi."
+      },
+      {
+        "id": "msg-14",
+        "senderId": "user-2",
+        "text": "Porco Dio, mi è appena caduto il caffè sui pantaloni."
+      },
+      {
+        "id": "msg-15",
+        "senderId": "user-5",
+        "text": "Almeno adesso sei sveglio."
+      },
+      {
+        "id": "msg-16",
+        "senderId": "user-4",
+        "text": "Qualcuno ha un caricatore USB-C da prestarmi?"
+      },
+      {
+        "id": "msg-17",
+        "senderId": "user-3",
+        "text": "Ne ho uno in macchina, ricordami di dartelo."
+      },
+      {
+        "id": "msg-18",
+        "senderId": "user-6",
+        "text": "Il mio ha smesso di funzionare dopo due settimane."
+      },
+      {
+        "id": "msg-19",
+        "senderId": "user-5",
+        "text": "Comprato sul solito sito improbabile?"
+      },
+      {
+        "id": "msg-20",
+        "senderId": "user-6",
+        "text": "Costava tre euro, ho voluto credere nel progetto."
+      },
+      {
+        "id": "msg-21",
+        "senderId": "user-1",
+        "text": "Promemoria pizza: la proposta resta sabato 21 novembre alle 20 da Mario."
+      },
+      {
+        "id": "msg-22",
+        "senderId": "user-2",
+        "text": "Il responsabile non mi ha ancora risposto sul turno. Per la pizza resto in forse."
+      },
+      {
+        "id": "msg-23",
+        "senderId": "user-3",
+        "text": "Mi hanno appena ricordato che sabato sera ho una cena di famiglia. Ritiro il mio sì: alla pizza non posso venire."
+      },
+      {
+        "id": "msg-24",
+        "senderId": "user-5",
+        "text": "La chat delle famiglie colpisce ancora."
+      },
+      {
+        "id": "msg-25",
+        "senderId": "user-3",
+        "text": "Avevo silenziato quella chat e mi ero perso tutto."
+      },
+      {
+        "id": "msg-26",
+        "senderId": "user-4",
+        "text": "Io ho 847 messaggi non letti in quella del condominio."
+      },
+      {
+        "id": "msg-27",
+        "senderId": "user-6",
+        "text": "Sicuramente una discussione sul parcheggio."
+      },
+      {
+        "id": "msg-28",
+        "senderId": "user-4",
+        "text": "Peggio, qualcuno ha lasciato un ombrello nell'androne."
+      },
+      {
+        "id": "msg-29",
+        "senderId": "user-1",
+        "text": "Ragazzi forse salta anche per me la pizza di sabato, mi hanno proposto un turno extra. Per ora mettetemi in forse."
+      },
+      {
+        "id": "msg-30",
+        "senderId": "user-5",
+        "text": "Per me invece nessun cambiamento: confermo la pizza di sabato alle 20 da Mario."
+      },
+      {
+        "id": "msg-31",
+        "senderId": "user-2",
+        "text": "È arrivata la risposta: sabato sera non lavoro. Confermo la pizza del 21 alle 20 da Mario."
+      },
+      {
+        "id": "msg-32",
+        "senderId": "user-6",
+        "text": "Intanto hanno cambiato di nuovo allenatore."
+      },
+      {
+        "id": "msg-33",
+        "senderId": "user-3",
+        "text": "Quello nuovo dura fino a Natale secondo me."
+      },
+      {
+        "id": "msg-34",
+        "senderId": "user-4",
+        "text": "Ottimista."
+      },
+      {
+        "id": "msg-35",
+        "senderId": "user-5",
+        "text": "Potrebbero mettere il mio tostapane in panchina, avrebbe idee migliori."
+      },
+      {
+        "id": "msg-36",
+        "senderId": "user-1",
+        "text": "Il tostapane almeno scalda l'ambiente."
+      },
+      {
+        "id": "msg-37",
+        "senderId": "user-2",
+        "text": "Questa battuta va denunciata."
+      },
+      {
+        "id": "msg-38",
+        "senderId": "user-4",
+        "text": "Tornando alla pizza: il mio turno è ancora incerto, quindi per sabato resto forse."
+      },
+      {
+        "id": "msg-39",
+        "senderId": "user-6",
+        "text": "Io resto fuori dalla pizza, il biglietto dello stadio l'ho già preso."
+      },
+      {
+        "id": "msg-40",
+        "senderId": "user-3",
+        "text": "Comunque qualcuno mi spiega perché il telefono si aggiorna sempre quando devo uscire?"
+      },
+      {
+        "id": "msg-41",
+        "senderId": "user-5",
+        "text": "Perché sente la paura."
+      },
+      {
+        "id": "msg-42",
+        "senderId": "user-2",
+        "text": "Il mio sceglie il momento in cui devo mostrare un biglietto."
+      },
+      {
+        "id": "msg-43",
+        "senderId": "user-1",
+        "text": "Niente, mi hanno confermato il turno extra. Per la pizza sabato passo da forse a no."
+      },
+      {
+        "id": "msg-44",
+        "senderId": "user-4",
+        "text": "Oggi organizzarsi sembra un lavoro a tempo pieno."
+      },
+      {
+        "id": "msg-45",
+        "senderId": "user-6",
+        "text": "Con uno stipendio in patatine."
+      },
+      {
+        "id": "msg-46",
+        "senderId": "user-3",
+        "text": "Ho appena mandato una mail senza allegato scrivendo 'come da allegato'."
+      },
+      {
+        "id": "msg-47",
+        "senderId": "user-2",
+        "text": "Un grande classico."
+      },
+      {
+        "id": "msg-48",
+        "senderId": "user-5",
+        "text": "Io una volta ho sbagliato pure il destinatario."
+      },
+      {
+        "id": "msg-49",
+        "senderId": "user-1",
+        "text": "Colpo di scena: il collega si prende il turno. Cambio di nuovo, confermo la pizza sabato 21 alle 20 da Mario."
+      },
+      {
+        "id": "msg-50",
+        "senderId": "user-2",
+        "text": "Perfetto, anch'io confermo ancora la stessa pizza di sabato."
+      },
+      {
+        "id": "msg-51",
+        "senderId": "user-3",
+        "text": "Io purtroppo confermo il mio no alla pizza: rimane la cena di famiglia."
+      },
+      {
+        "id": "msg-52",
+        "senderId": "user-4",
+        "text": "Per me nessuna novità dal lavoro. Non contatemi come confermato: per la pizza rimango forse."
+      },
+      {
+        "id": "msg-53",
+        "senderId": "user-5",
+        "text": "Io ci sono alla pizza, conferma definitiva."
+      },
+      {
+        "id": "msg-54",
+        "senderId": "user-6",
+        "text": "Ribadisco che alla pizza non ci sono, sarò allo stadio."
+      },
+      {
+        "id": "msg-55",
+        "senderId": "user-1",
+        "text": "Data, ora e posto della pizza restano sabato 21 novembre 2026, ore 20, Pizzeria Da Mario."
+      },
+      {
+        "id": "msg-56",
+        "senderId": "user-3",
+        "text": "Tra parentesi, ho recuperato il caricatore di cui parlavamo."
+      },
+      {
+        "id": "msg-57",
+        "senderId": "user-4",
+        "text": "Grande, il telefono ormai vive attaccato al muro."
+      },
+      {
+        "id": "msg-58",
+        "senderId": "user-2",
+        "text": "Io ho dimenticato pure dove ho parcheggiato stamattina."
+      },
+      {
+        "id": "msg-59",
+        "senderId": "user-6",
+        "text": "Fai partire l'allarme e segui il rumore."
+      },
+      {
+        "id": "msg-60",
+        "senderId": "user-5",
+        "text": "Questo gruppo dovrebbe avere un adulto responsabile."
+      }
+    ],
+    "expected": {
+      "date": "2026-11-21",
+      "time": "20:00",
+      "place": "Pizzeria Da Mario",
+      "yes": ["user-1", "user-2", "user-5"],
+      "no": ["user-3", "user-6"],
+      "maybe": ["user-4"]
+    }
+  }

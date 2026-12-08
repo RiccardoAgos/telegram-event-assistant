@@ -1,0 +1,28 @@
+{
+  "scenarioId": "proposte-miste",
+  "description": "Tre date: una con due sì, una con soli no e forse, una senza risposte. Cambio di idea e messaggi fuori tema. Il totale di 8 partecipanti è fittizio, usato soltanto per verificare Senza risposta.",
+  "title": "Cena tra amici",
+  "expectedModel": "gpt-5.4",
+  "expectedParticipantCount": 8,
+  "messages": [
+    {"id":"msg-1","senderId":"user-1","senderName":"Riccardo","sentAt":"2026-11-27T18:00:00+01:00","text":"Per la cena propongo sabato 28 novembre 2026 alle 21:00 alla Cascina delle Rose. Io sabato ci sono."},
+    {"id":"msg-2","senderId":"user-2","senderName":"Matteo","sentAt":"2026-11-27T18:01:00+01:00","text":"Sabato 28 novembre io ci sono."},
+    {"id":"msg-3","senderId":"user-3","senderName":"Gioele","sentAt":"2026-11-27T18:02:00+01:00","text":"Io sabato 28 novembre non posso venire."},
+    {"id":"msg-4","senderId":"user-1","senderName":"Riccardo","sentAt":"2026-11-27T18:03:00+01:00","text":"Valutiamo anche domenica 29 novembre 2026 alle 20:00 a Carpegna. Sto solo proponendo un'alternativa: per domenica non ho ancora dato una disponibilità."},
+    {"id":"msg-5","senderId":"user-2","senderName":"Matteo","sentAt":"2026-11-27T18:04:00+01:00","text":"Per domenica 29 novembre forse ci sono."},
+    {"id":"msg-6","senderId":"user-3","senderName":"Gioele","sentAt":"2026-11-27T18:05:00+01:00","text":"Domenica 29 novembre non posso."},
+    {"id":"msg-7","senderId":"user-4","senderName":"Ada","sentAt":"2026-11-27T18:06:00+01:00","text":"Terza proposta per la cena: lunedì 30 novembre 2026. Orario e luogo ancora da definire. Non sto dando la mia disponibilità."},
+    {"id":"msg-8","senderId":"user-1","senderName":"Riccardo","sentAt":"2026-11-27T18:07:00+01:00","text":"Comunque avete visto la partita? Che gol assurdo."},
+    {"id":"msg-9","senderId":"user-2","senderName":"Matteo","sentAt":"2026-11-27T18:08:00+01:00","text":"Per sabato 28 novembre adesso sono in forse, devo controllare una cosa."},
+    {"id":"msg-10","senderId":"user-2","senderName":"Matteo","sentAt":"2026-11-27T18:09:00+01:00","text":"Ho controllato: confermo sabato 28 novembre, ci sono."},
+    {"id":"msg-11","senderId":"user-4","senderName":"Ada","sentAt":"2026-11-27T18:10:00+01:00","text":"Per domenica 29 novembre io sono in forse."},
+    {"id":"msg-12","senderId":"user-3","senderName":"Gioele","sentAt":"2026-11-27T18:11:00+01:00","text":"Di calcio parliamone dopo, ho il telefono quasi scarico."}
+  ],
+  "expected": [
+    {"date":"2026-11-28","time":"21:00","place":"Cascina delle Rose","yes":["user-1","user-2"],"no":["user-3"],"maybe":[]},
+    {"date":"2026-11-29","time":"20:00","place":"Carpegna","yes":[],"no":["user-3"],"maybe":["user-2","user-4"]},
+    {"date":"2026-11-30","time":null,"place":null,"yes":[],"no":[],"maybe":[]}
+  ],
+  "expectedLeadingDates": ["2026-11-28"],
+  "expectedHasUncertainties": false
+}

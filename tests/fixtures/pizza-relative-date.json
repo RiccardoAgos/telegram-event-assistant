@@ -1,0 +1,124 @@
+{
+    "scenarioId": "pizza-relative-dates",
+    "description": "Date relative interpretate rispetto all'orario di ciascun messaggio in Europe/Rome. La conversazione attraversa la mezzanotte tra venerdì e sabato.",
+    "title": "Pizza tra amici",
+    "messages": [
+      {
+        "id": "msg-1",
+        "senderId": "user-1",
+        "sentAt": "2026-11-20T23:40:00+01:00",
+        "text": "Pizza domani alle 20 alla Pizzeria Da Mario? Io domani ci sono."
+      },
+      {
+        "id": "msg-2",
+        "senderId": "user-2",
+        "sentAt": "2026-11-20T23:42:00+01:00",
+        "text": "Domani non posso. Propongo dopodomani: dopodomani ci sono, sempre alle 20 da Mario."
+      },
+      {
+        "id": "msg-3",
+        "senderId": "user-3",
+        "sentAt": "2026-11-20T23:44:00+01:00",
+        "text": "Per la pizza io domani sì, dopodomani no."
+      },
+      {
+        "id": "msg-4",
+        "senderId": "user-4",
+        "sentAt": "2026-11-20T23:46:00+01:00",
+        "text": "Per me domani forse, dopodomani invece confermo la pizza."
+      },
+      {
+        "id": "msg-5",
+        "senderId": "user-5",
+        "sentAt": "2026-11-20T23:48:00+01:00",
+        "text": "Il mio telefono ha deciso di aggiornarsi proprio adesso."
+      },
+      {
+        "id": "msg-6",
+        "senderId": "user-2",
+        "sentAt": "2026-11-20T23:50:00+01:00",
+        "text": "Almeno smetti di mandarci video del gatto per dieci minuti."
+      },
+      {
+        "id": "msg-7",
+        "senderId": "user-1",
+        "sentAt": "2026-11-20T23:53:00+01:00",
+        "text": "Per la pizza dopodomani non ho ancora controllato gli impegni. Confermo soltanto domani per ora."
+      },
+      {
+        "id": "msg-8",
+        "senderId": "user-5",
+        "sentAt": "2026-11-20T23:58:00+01:00",
+        "text": "L'aggiornamento è fermo al sette per cento."
+      },
+      {
+        "id": "msg-9",
+        "senderId": "user-1",
+        "sentAt": "2026-11-21T00:02:00+01:00",
+        "text": "Ho controllato anche l'altro giorno: per la pizza domani ci sono. Confermo quindi sia oggi sia domani."
+      },
+      {
+        "id": "msg-10",
+        "senderId": "user-2",
+        "sentAt": "2026-11-21T00:04:00+01:00",
+        "text": "Per evitare equivoci dopo mezzanotte: alla pizza oggi non posso, domani invece ci sono."
+      },
+      {
+        "id": "msg-11",
+        "senderId": "user-5",
+        "sentAt": "2026-11-21T00:05:00+01:00",
+        "text": "Il telefono si è riavviato. Il gatto tornerà presto sui vostri schermi."
+      },
+      {
+        "id": "msg-12",
+        "senderId": "user-3",
+        "sentAt": "2026-11-21T00:07:00+01:00",
+        "text": "Le mie disponibilità per la pizza non cambiano: oggi sì e domani no."
+      },
+      {
+        "id": "msg-13",
+        "senderId": "user-4",
+        "sentAt": "2026-11-21T00:09:00+01:00",
+        "text": "Anche per me nessun cambiamento: pizza oggi forse, domani sì."
+      },
+      {
+        "id": "msg-14",
+        "senderId": "user-1",
+        "sentAt": "2026-11-21T00:11:00+01:00",
+        "text": "Orario e posto restano alle 20 alla Pizzeria Da Mario per entrambe le alternative. Non abbiamo ancora fissato definitivamente il giorno."
+      },
+      {
+        "id": "msg-15",
+        "senderId": "user-5",
+        "sentAt": "2026-11-21T00:13:00+01:00",
+        "text": "Prima di dormire devo ancora trovare il caricatore."
+      },
+      {
+        "id": "msg-16",
+        "senderId": "user-3",
+        "sentAt": "2026-11-21T00:14:00+01:00",
+        "text": "Probabilmente è attaccato al telefono."
+      }
+    ],
+    "expected": [
+      {
+        "date": "2026-11-21",
+        "time": "20:00",
+        "place": "Pizzeria Da Mario",
+        "yes": ["user-1", "user-3"],
+        "no": ["user-2"],
+        "maybe": ["user-4"]
+      },
+      {
+        "date": "2026-11-22",
+        "time": "20:00",
+        "place": "Pizzeria Da Mario",
+        "yes": ["user-1", "user-2", "user-4"],
+        "no": ["user-3"],
+        "maybe": []
+      }
+    ],
+    "expectedLeadingDates": [
+      "2026-11-22"
+    ]
+  }
